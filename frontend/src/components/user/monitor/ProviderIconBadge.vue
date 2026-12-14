@@ -24,5 +24,6 @@ const providerTint = computed(() => ({
   zhipu: 'text-indigo-600 dark:text-indigo-300',
   deepseek: 'text-teal-600 dark:text-teal-300',
   opencode_go: 'text-amber-700 dark:text-amber-300',
+  ollama_cloud: 'text-stone-600 dark:text-stone-300',
 } as Record<string, string>)[props.provider] ?? 'text-gray-500 dark:text-gray-300')
 </script>

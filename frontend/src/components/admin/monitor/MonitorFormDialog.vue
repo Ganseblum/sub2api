@@ -115,7 +115,7 @@
             </label>
           </div>
         </div>
-        <p v-if="pelicanEnabled" class="mt-1 text-xs text-gray-400">默认选择 gpt-6-astra 和 gpt-6.1-sol；最多选择 5 个模型。</p>
+        <p v-if="pelicanEnabled" class="mt-1 text-xs text-gray-400">默认选择 gpt-6.3-astra 和 gpt-6.2-sol；最多选择 5 个模型。</p>
         <template v-if="pelicanEnabled">
           <label for="pelican-interval" class="input-label mt-4">检测频率</label>
           <Select id="pelican-interval" v-model="pelicanInterval" :options="pelicanIntervalOptions" aria-label="检测频率" />

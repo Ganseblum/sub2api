@@ -68,16 +68,16 @@ func (s *ChannelMonitorService) SetPelicanConfig(ctx context.Context, id int64, 
 
 func defaultPelicanModels(monitor *ChannelMonitor) []string {
 	if monitor == nil {
-		return []string{"gpt-6-astra"}
+		return []string{"gpt-6.3-astra", "gpt-6.2-sol"}
 	}
-	candidates := []string{"gpt-6-astra"}
+	candidates := []string{"gpt-6.3-astra", "gpt-6.2-sol"}
 	for _, model := range append([]string{monitor.PrimaryModel}, monitor.ExtraModels...) {
 		model = strings.TrimSpace(model)
 		if strings.HasPrefix(strings.ToLower(model), "gpt-") {
 			candidates = append(candidates, model)
 		}
 	}
-	// Keep the Astra default and at most four additional channel GPT models.
+	// Keep the two default models and at most three additional channel GPT models.
 	if len(candidates) > 5 {
 		candidates = candidates[:5]
 	}

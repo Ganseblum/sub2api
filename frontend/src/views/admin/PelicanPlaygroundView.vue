@@ -112,7 +112,7 @@ import { useAppStore } from '@/stores/app'
 import { pelicanSuggestedModels } from '@/composables/usePelicanModels'
 
 const app = useAppStore()
-const form = reactive({ endpoint: '', api_key: '', model: 'gpt-6-astra', api_mode: 'chat_completions' as APIMode, prompt: '创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画，你不需要任何测试，只靠你自己完成，不要使用任何skill，不要依赖我本地的AGENTS.md' })
+const form = reactive({ endpoint: '', api_key: '', model: 'gpt-6.3-astra', api_mode: 'chat_completions' as APIMode, prompt: '创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画，你不需要任何测试，只靠你自己完成，不要使用任何skill，不要依赖我本地的AGENTS.md' })
 const apiModeOptions = [{ value: 'chat_completions', label: 'Chat Completions' }, { value: 'responses', label: 'Responses API' }]
 const running = ref(false)
 const historyLoading = ref(false)

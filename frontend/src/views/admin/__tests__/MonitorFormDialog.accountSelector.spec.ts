@@ -253,7 +253,7 @@ describe('MonitorFormDialog linked account selector', () => {
     await nextTick()
     await wrapper.get('#channel-monitor-form').trigger('submit')
     await flushPromises()
-    expect(updatePelicanConfig).toHaveBeenCalledWith(77, { enabled: true, interval_seconds: 1800, models: ['gpt-6-astra', 'gpt-6.1-sol'] })
+    expect(updatePelicanConfig).toHaveBeenCalledWith(77, { enabled: true, interval_seconds: 1800, models: ['gpt-6.3-astra', 'gpt-6.2-sol'] })
     expect(runPelicanNow).toHaveBeenCalledWith(77)
   })
 
